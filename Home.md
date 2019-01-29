@@ -1,4 +1,4 @@
-Welcome to the CS-5551-Tutorial1 wiki!
+**Welcome to the CS-5551-Tutorial1 wiki!**
 
 For this lab assignment, we were tasked with creating accounts and installing (and sometimes practicing with) different development toolsets.  These included: **GitHub Desktop**, **Git shell**, **Zen Hub (with browser plugin)**, **Creately**, **WebStorm IDE**, **Brackets Text Editor**, **Ionic CLI**, **Node JS**, and **NPM**.
 
