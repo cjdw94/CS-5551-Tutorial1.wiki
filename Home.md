@@ -6,7 +6,7 @@ All installations occurred successfully, with no remarkable complications.
 
 
 **New repository made for Lab 1 and cloned with GitHub Desktop**
-[/images/01_Repo_Directories_Sample_Commit.PNG|alt=octocat]
+![](https://raw.githubusercontent.com/wiki/cjdw94/CS-5551-Tutorial1/images/01_Repo_Directories_Sample_Commit.PNG)
 
 
 **MinGW installed and used to navigate/use Git through Bash**
